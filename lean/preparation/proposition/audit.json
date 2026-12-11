@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Order zero is included. One half, one, and two are excluded from the target, in keeping with the separate results discussed on page five.",
+      "clause": "renyi-orders",
+      "conclusion": "For each allowed order, the same weighted output inequality is required for every normalized pure state and every measured proper subset.",
+      "definitions": "The first range lies strictly between one and two. The second starts at zero and lies strictly below one, with one half removed.",
+      "dependencies": "The scope comes from Section Three subsection B and its repetition in Section Six, read together with the order convention on pages six and eight.",
+      "hypotheses": "The paper discusses nonnegative orders in the equivalence of Equation Thirty-Eight and gives an explicit order-zero interpretation in Equation Sixty-One.",
+      "nonvacuity": "Zero and three halves are examples of permitted orders in the lower and upper ranges respectively.",
+      "quantifiers": "The Rényi order is universally quantified over the union of the two ranges, with the same subsequent state and measurement quantifiers for either range.",
+      "scope_and_credit": "Both ranges are posed by Tarabunga, Frau, Haug, Tirrito and Piroli in the first arXiv version, which repeats them as one question.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A zero total size cannot satisfy the strict size condition. The empty chosen subset has a single outcome and leaves the input vector intact.",
+      "clause": "pure-state-and-measured-subset",
+      "conclusion": "The coordinate test in the projection retains exactly the amplitudes compatible with the outcome and keeps the resulting vector in the original system.",
+      "definitions": "Bit strings specify the computational basis, and a complex amplitude at each string describes an arbitrary pure-state vector on that basis.",
+      "dependencies": "The qubit-space convention in Section Two subsection A and the computational-basis projector in Equation Five fix this indexing.",
+      "hypotheses": "The squared magnitudes of the input amplitudes sum to one. The injection requires the chosen coordinates to be distinct.",
+      "nonvacuity": "For any positive total size a basis vector provides a normalized state, and the empty embedding is available for that system.",
+      "quantifiers": "The target ranges over every pair of natural sizes with fewer measured than total qubits, every injective enumeration of those coordinates, and every normalized state.",
+      "scope_and_credit": "The authors define the test on arbitrary proper subsets. Enumerating the same subset differently only permutes the outcomes.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "An outcome of weight zero contributes zero and is never used to define a normalized output in the active branch.",
+      "clause": "born-probabilities-and-branches",
+      "conclusion": "Each positive-weight branch contributes its weight times its BMSA, with BMSA evaluated on a normalized state of the original number of qubits.",
+      "definitions": "Squaring and summing the projected amplitudes gives the Born weight. Dividing the projected vector by the square root of that weight gives the pure branch.",
+      "dependencies": "For a rank-one input density matrix, the trace of its projection on both sides in Equation Five is the squared norm of the projected vector.",
+      "hypotheses": "The input is normalized and the outcome coordinate tests partition the computational basis, so the weights are nonnegative and sum to one.",
+      "nonvacuity": "The weights sum to one. For example, a computational basis input gives weight one to the matching outcome.",
+      "quantifiers": "Every bit assignment on the measured coordinates enters the finite sum. The normalized output expression is used only for an assignment of positive weight.",
+      "scope_and_credit": "The Born weight and post-measurement state are the pure-state form of the authors’ measurement criterion in Section Two subsection B.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The support has at least one point at order zero. At positive order the power sum is positive, and order one is excluded by the target.",
+      "clause": "finite-renyi-entropies",
+      "conclusion": "The Lean entropy branch at zero and the positive-order power-sum expression return the values in the frozen manuscript in nats.",
+      "definitions": "At zero the entropy is the natural logarithm of the number of positive entries. At positive order it is the natural logarithm of the power sum divided by one minus the order.",
+      "dependencies": "Equation Thirty-Six supplies the power sum and logarithm. Equation Sixty-One supplies the support-size interpretation in a stabilizer basis.",
+      "hypotheses": "The distributions have nonnegative entries and total mass one because the input or active output is normalized and the Clifford change of basis is unitary.",
+      "nonvacuity": "A point mass gives entropy zero at every allowed order, with support size one at order zero.",
+      "quantifiers": "For each permitted order the entropy is calculated on the whole finite distribution of squared amplitudes in the chosen basis.",
+      "scope_and_credit": "These are the participation entropies in the authors’ equivalent BMSA formula, applied to the specified order ranges.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The signs and flips include the identity Pauli and all single-qubit generators. A global phase leaves all squared amplitudes and hence the entropy unchanged.",
+      "clause": "clifford-minimum",
+      "conclusion": "The real infimum in Lean is the attained minimum of the entropies computed from the squared amplitudes after applying the adjoint Clifford matrix.",
+      "definitions": "The columns must be orthonormal. The matrix must intertwine every Pauli string with another Pauli string, using bit flips, coordinate signs and powers of the imaginary unit.",
+      "dependencies": "The Pauli normalizer is defined in Section Two subsection A. Equation Thirty-Eight proves equality with the minimum of Rényi entropy over stabilizer twirls from Equation Thirty-One.",
+      "hypotheses": "For a square finite matrix orthonormal columns give unitarity. Conjugation is injective and sends the finite Pauli group into itself, so its image is the whole group.",
+      "nonvacuity": "The identity is Clifford. The conjugation permutations form a finite set, and two unitaries giving the same permutation differ by a scalar since commuting with all coordinate sign and flip operators forces a scalar matrix.",
+      "quantifiers": "For each input or active branch and each permitted order, the range of entropy values uses all Clifford unitary matrices on the original qubit space.",
+      "scope_and_credit": "The authors supply the twirl definition and prove equivalence with the Clifford measurement minimum. The frozen target uses that equivalent quantity on pure states.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Terms of weight zero drop out. For the empty subset the lone output is the input and the inequality becomes equality.",
+      "clause": "average-inequality",
+      "conclusion": "The output average is less than or equal to the input BMSA, exactly the direction of Equation Six with the input written on the right.",
+      "definitions": "The left-hand side is the finite Born-weighted average of the same Rényi BMSA evaluated on each positive-weight output.",
+      "dependencies": "Equation Six gives the strong-monotonicity criterion and the open question on page five applies it to the Rényi BMSA of Equation Thirty-One.",
+      "hypotheses": "Each branch is produced by computational-basis projection and normalization at the given order, using the same full-system BMSA as for the input.",
+      "nonvacuity": "A computational basis state with one observed qubit in a two-qubit system provides a concrete allowed measurement and normalized input.",
+      "quantifiers": "The final inequality is required for every allowed order, every permitted system and subset size, every measured subset, and every normalized pure input.",
+      "scope_and_credit": "The five original authors pose this average monotonicity question. Their separate Shannon pruning conjecture compares two entropy laws for a fixed branch.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "0c44e1849d7baabc5dcb414873bc18e6d8ea240f7d19f3bb55a3b6b44b9ad06d",
+  "repository": "lean4human/L4H-20261211-200204-4D43-StrongMonotonicityOfRenyiBasisMinimizedStabilizernessAsymmetry",
+  "reviewer_operation": "site-review-h7TTzpmp4IeSjgCfx_Mt6BA9LWBYh3QI8_JM8d7b3lY",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The first arXiv version asks for the strong monotonicity of pure-state Rényi BMSA on both ranges in Section Three subsection B and repeats those ranges in Section Six. Equation Five determines the measured proper subset and branch projector, and Equation Six determines the Born-weighted direction. Equations Twenty-Nine and Thirty-One define BMSA by a stabilizer twirl. Equations Thirty-Six through Thirty-Nine give the equivalent Clifford minimum, and Equation Sixty-One covers order zero. The six anchored clauses account for the order ranges, the state and subset, the positive branches and weights, the finite entropies, the Clifford minimum, and the comparison for every permitted input.",
+  "source_digest": "8c5335b56b097525d40e040bfb30443de1054921b78367de89490a34c839f1c9",
+  "target_id": "proposition"
+}
