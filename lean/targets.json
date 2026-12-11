@@ -24,6 +24,30 @@
           "value": "本题询问在所列阶数上，计算基测量是否可能使纯态的最小稳定子基 Rényi 测量熵在各结果上按概率加权后增大。"
         }
       },
+      "review": {
+        "boundary_cases": "Order zero uses support size, orders one half and one have already been treated in the paper, and order two and higher lie outside the open ranges. An empty measured subset is the identity measurement, and branches of zero weight contribute zero.",
+        "correspondence": {
+          "conclusion": "The average Rényi BMSA of branches with positive Born probability is at most the Rényi BMSA of the input pure state, in the direction of Equation Six.",
+          "correspondence": "A finite embedding numbers the chosen qubits. Its coordinate test implements the projector, and the squared complex norms and square-root scaling give Born weights and normalized branch states.",
+          "definitions": "The target uses the Clifford basis entropy equivalent to the pure stabilizer twirl by Equations Thirty-Six through Thirty-Nine. It uses log support size at order zero as in Equation Sixty-One.",
+          "hypotheses": "The state is an arbitrary normalized complex vector on computational bit strings. The Rényi order belongs to either of the two unresolved ranges, and the measured qubits form an arbitrary proper subset.",
+          "reviewer": "site-review-h7TTzpmp4IeSjgCfx_Mt6BA9LWBYh3QI8_JM8d7b3lY",
+          "scope": "The proposition covers the original pure-state computational-basis measurement criterion for both open ranges. The fixed-branch Shannon pruning conjecture in Section Five subsection C has its own proposition and proof record.",
+          "source_statement": "The five authors ask about strong monotonicity in Section Three subsection B, page five, and restate the same question in Section Six, page twelve, of the first arXiv version."
+        },
+        "dependencies": "The target is formulated with Mathlib and local matrix, entropy and measurement definitions. Paper Equation Thirty-Eight supplies the correspondence between the Clifford measurement minimum and the twirl definition.",
+        "domains": "System size and subset size are natural numbers. Strict inequality forces a positive system size, and the finite bit strings index both complex amplitudes and computational measurement outcomes.",
+        "evidence": {
+          "audit_sha256": "f35ebca3d30d4a52f033f12be0015ff9891bcbf385b655d643a6c9dafc92bf8f",
+          "owner_pull_request": 1,
+          "proposal_sha256": "0c44e1849d7baabc5dcb414873bc18e6d8ea240f7d19f3bb55a3b6b44b9ad06d"
+        },
+        "nonvacuity": "Computational basis vectors satisfy normalization for each positive system size, either order interval admits real parameters, and the identity matrix is a Clifford matrix.",
+        "preparer": "site-publication-1bf97279bdc18709bdca1353ffaca9bd9e851d36",
+        "reviewer": "site-review-h7TTzpmp4IeSjgCfx_Mt6BA9LWBYh3QI8_JM8d7b3lY",
+        "source_sha256": "8c5335b56b097525d40e040bfb30443de1054921b78367de89490a34c839f1c9",
+        "target_digest": "be0fb8049894348ab6db494f646e6b0432afd9ffc74e8017f24cd6962bf32465"
+      },
       "source": {
         "authors": [
           "Poetri Sonya Tarabunga",
@@ -38,7 +62,7 @@
         "revision": "1bf97279bdc18709bdca1353ffaca9bd9e851d36",
         "sha256": "8c5335b56b097525d40e040bfb30443de1054921b78367de89490a34c839f1c9"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "be0fb8049894348ab6db494f646e6b0432afd9ffc74e8017f24cd6962bf32465"
     }
   }
