@@ -9,5 +9,37 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-200204-4D43-StrongMonotonicityOfRenyiBasisMinimizedStabilizernessAsymmetry",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $\\alpha$ be a real Rényi order satisfying $1<\\alpha<2$ or $0\\le\\alpha<1$ with $\\alpha\\ne\\tfrac12$. Let $N\\ge1$ and let $\\lvert\\psi\\rangle$ be any normalized pure state of $N$ qubits. For any subset $\\Lambda$ of $m<N$ qubits, measure those qubits in the computational basis. For an outcome $\\lambda\\in\\{0,1\\}^{\\Lambda}$ let $\\Pi_\\lambda=\\lvert\\lambda\\rangle\\langle\\lambda\\rvert_\\Lambda\\otimes I_{\\Lambda^c}$ be the projector on the original $N$ qubits. Write $p_\\lambda=\\|\\Pi_\\lambda\\lvert\\psi\\rangle\\|^2$ and, for $p_\\lambda>0$, set $\\lvert\\psi_\\lambda\\rangle=\\Pi_\\lambda\\lvert\\psi\\rangle/\\sqrt{p_\\lambda}$.\n\nDoes the Rényi basis-minimized stabilizerness asymmetry satisfy\n$$\n\\sum_{\\lambda:\\,p_\\lambda>0}p_\\lambda A_\\alpha(\\lvert\\psi_\\lambda\\rangle)\n\\le A_\\alpha(\\lvert\\psi\\rangle)\n$$\nfor every such order, state, and choice of measured qubits?",
+          "title": "Strong monotonicity of Rényi basis-minimized stabilizerness asymmetry",
+          "value": "The question asks whether computational-basis measurement can increase the average minimum stabilizer-basis Rényi measurement entropy of a pure state at the indicated orders."
+        },
+        "zh": {
+          "statement": "设实 Rényi 阶数 $\\alpha$ 满足 $1<\\alpha<2$，或满足 $0\\le\\alpha<1$ 且 $\\alpha\\ne\\tfrac12$。任取 $N\\ge1$ 和归一化的 $N$ 量子比特纯态 $\\lvert\\psi\\rangle$。取由 $m<N$ 个量子比特组成的任意集合 $\\Lambda$，在计算基下测量这些量子比特。对于结果 $\\lambda\\in\\{0,1\\}^{\\Lambda}$，令 $\\Pi_\\lambda=\\lvert\\lambda\\rangle\\langle\\lambda\\rvert_\\Lambda\\otimes I_{\\Lambda^c}$ 为原 $N$ 量子比特空间上的投影。记 $p_\\lambda=\\|\\Pi_\\lambda\\lvert\\psi\\rangle\\|^2$，并在 $p_\\lambda>0$ 时令 $\\lvert\\psi_\\lambda\\rangle=\\Pi_\\lambda\\lvert\\psi\\rangle/\\sqrt{p_\\lambda}$。\n\n对每个这样的阶数、输入纯态和测量集合，Rényi 基最小化稳定子非对称性是否满足\n$$\n\\sum_{\\lambda:\\,p_\\lambda>0}p_\\lambda A_\\alpha(\\lvert\\psi_\\lambda\\rangle)\n\\le A_\\alpha(\\lvert\\psi\\rangle)?\n$$",
+          "title": "Rényi 基最小化稳定子非对称性的强单调性",
+          "value": "本题询问在所列阶数上，计算基测量是否可能使纯态的最小稳定子基 Rényi 测量熵在各结果上按概率加权后增大。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Poetri Sonya Tarabunga",
+          "Martina Frau",
+          "Tobias Haug",
+          "Emanuele Tirrito",
+          "Lorenzo Piroli"
+        ],
+        "locator": "Section Three, subsection B, page five, in the paragraph following Equation Thirty-Three. The question is restated in Section Six on page twelve. Section Two, subsection B, page three, gives the strong monotonicity condition. Section Four, subsection A, page six, gives the equivalent measurement entropy definition.",
+        "path": "README.md",
+        "prior_credit": "Tarabunga, Frau, Haug, Tirrito and Piroli posed the question and proved the equivalence between the stabilizer twirl and the basis-minimized measurement entropy formulations.",
+        "revision": "1bf97279bdc18709bdca1353ffaca9bd9e851d36",
+        "sha256": "8c5335b56b097525d40e040bfb30443de1054921b78367de89490a34c839f1c9"
+      },
+      "state": "preparing",
+      "target_digest": "be0fb8049894348ab6db494f646e6b0432afd9ffc74e8017f24cd6962bf32465"
+    }
+  }
 }
